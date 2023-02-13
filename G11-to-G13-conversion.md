@@ -23,3 +23,4 @@ There is a reboot after the IOC upodate is finished:
 After the reboot is completed you will see this "error" on screen:
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!
+NEVER EVER CANCEL the update --> a bricked unit is most likely the result.

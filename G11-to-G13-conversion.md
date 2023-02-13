@@ -3,9 +3,11 @@ This document is NOT finished
 # metainfo2
 
 Check metainfo2.txt for instructions:
+
 ![image](https://user-images.githubusercontent.com/98130152/218587320-c3a2f48a-139c-4d43-88f1-6c2364008fce.png)
 - remove # before `checkAllUpdates = "true"`
 - add # before `checkIfNotEqual = "true"`
+
 ![image](https://user-images.githubusercontent.com/98130152/218587349-570290c5-8d46-4481-a43b-37d634dd663f.png)
 - remove # before `SupportedTrains = "MHI2_ER_VWG1*"`
 - add # before `SupportedTrains = "MHI2_ER_VWG13`

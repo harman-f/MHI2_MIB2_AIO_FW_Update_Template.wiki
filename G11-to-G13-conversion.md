@@ -21,11 +21,10 @@ After the x reboot the old 8'' screen will stop working
 While the FW update continues you can switch the screen to the new 9.2'' to be able to see the screen output for the last section of the FW update.
 
 As the old screen was connected during the start of the update, the unit will complain that it is missing...
-
-There is a reboot after the IOC upodate is finished:
+The unit will reboot after the IOC update is finished:
 ![image](https://user-images.githubusercontent.com/98130152/218586482-d7abf6ec-aef5-44ad-911d-1ddd961b2805.png)
 
-After the reboot is completed you will see this "error" on screen:
+After this reboot is completed and you have switched screens you will see this "error" on screen:
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!
 NEVER EVER CANCEL the update --> a bricked unit is most likely the result.

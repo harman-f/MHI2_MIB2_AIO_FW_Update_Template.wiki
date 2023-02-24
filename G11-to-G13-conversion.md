@@ -4,7 +4,7 @@ This document is NOT finished
 
 Check metainfo2.txt for instructions:
 
-![image](https://user-images.githubusercontent.com/98130152/218587320-c3a2f48a-139c-4d43-88f1-6c2364008fce.png)
+![image](https://user-images.githubusercontent.com/98130152/221278337-bda34a78-5997-4bad-9548-efbfaa26c0b6.png)
 - remove # before `checkAllUpdates = "true"`
 - add # before `checkIfNotEqual = "true"`
 ---------------

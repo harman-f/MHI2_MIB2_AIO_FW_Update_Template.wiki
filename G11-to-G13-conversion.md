@@ -3,14 +3,18 @@ This document is NOT finished
 # metainfo2
 
 Check metainfo2.txt for instructions:
-
-![image](https://user-images.githubusercontent.com/98130152/221278337-bda34a78-5997-4bad-9548-efbfaa26c0b6.png)
+--------------
 - remove # before `checkAllUpdates = "true"`
 - add # before `checkIfNotEqual = "true"`
+
+![image](https://user-images.githubusercontent.com/98130152/221278474-c6a50c96-11da-462f-8432-d0d2014f6d5f.png)
+
 ---------------
-![image](https://user-images.githubusercontent.com/98130152/221278150-2dcfa857-4886-4bc9-a571-abaecb95d5f3.png)
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`
+
+![image](https://user-images.githubusercontent.com/98130152/221278518-9d93cabb-1986-4911-98a0-80d9226ec757.png)
+
 
 FW update will check for G11 FW installed on unit during installation.
 NAND will only be formatted in case G11 is found on unit.

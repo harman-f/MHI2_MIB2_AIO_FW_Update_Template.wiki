@@ -5,7 +5,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 # metainfo2.txt
 
-Check metainfo2.txt and change:
+## Check metainfo2.txt and change:
 1. --------------
 - remove # before `checkAllUpdates = "true"`
 - add # before `checkIfNotEqual = "true"`

@@ -12,8 +12,7 @@ Check metainfo2.txt for instructions:
 ---------------
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`
-
-![image](https://user-images.githubusercontent.com/98130152/221278518-9d93cabb-1986-4911-98a0-80d9226ec757.png)
+![image](https://user-images.githubusercontent.com/98130152/221278608-ad8b13a8-653c-4fb2-83a8-3bb60c25e413.png)
 
 
 FW update will check for G11 FW installed on unit during installation.

@@ -1,6 +1,9 @@
-This document is NOT finished 
+# Update to MHI2_ER_VWG11_K3342
+The conversion from G11 to G13 always has to start from the latest G11 FW version:
+**SupportedTrains = "MHI2_ER_VWG11_K3342**
+If you start from older version, there is a high risk, that IOC update will fail and your screen inputs will not work.
 
-# metainfo2
+# metainfo2.txt
 
 Check metainfo2.txt for instructions:
 --------------
@@ -12,6 +15,7 @@ Check metainfo2.txt for instructions:
 ---------------
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`
+
 ![image](https://user-images.githubusercontent.com/98130152/221278608-ad8b13a8-653c-4fb2-83a8-3bb60c25e413.png)
 
 

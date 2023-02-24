@@ -36,3 +36,8 @@ After this reboot is completed and you have switched screens you will see this "
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!<br>
 NEVER EVER CANCEL the update --> a bricked unit is most likely the result.
+
+# After conversion
+
+You have to latest navigation DB, as it was deleted during this process.<br>
+Latest GraceNote and RadioStationDB are part of the FWpackage.

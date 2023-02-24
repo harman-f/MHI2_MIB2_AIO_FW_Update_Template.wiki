@@ -9,8 +9,8 @@ Check metainfo2.txt for instructions:
 - add # before `checkIfNotEqual = "true"`
 ---------------
 ![image](https://user-images.githubusercontent.com/98130152/221278150-2dcfa857-4886-4bc9-a571-abaecb95d5f3.png)
-- remove # before `SupportedTrains = "MHI2_ER_VWG1*"`
-- add # before `SupportedTrains = "MHI2_ER_VWG13`
+- remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
+- add # before `SupportedTrains = "MHI2_ER_VWG13*`
 
 FW update will check for G11 FW installed on unit during installation.
 NAND will only be formatted in case G11 is found on unit.

@@ -1,5 +1,5 @@
 # Update to latest G11 FW 1st!
-The conversion from G11 to G13 always has to start from the latest G11 FW version:
+The conversion from G11 to G13 always has to start from the latest G11 FW version:\n
 VW: MHI2_ER_VWG11_K3342**
 If you start from older version, there is a high risk, that IOC update will fail and your screen inputs will not work.
 

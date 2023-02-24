@@ -25,14 +25,14 @@ NAND will only be formatted in case G11 is found on unit.
 
 # During Installation
 
-After the x reboot the old 8'' screen will stop working
+After the x reboot the old 8'' screen will stop working.<br>
 While the FW update continues you can switch the screen to the new 9.2'' to be able to see the screen output for the last section of the FW update.
 
-As the old screen was connected during the start of the update, the unit will complain that it is missing...
-The unit will reboot after the IOC update is finished:
+As the old screen was connected during the start of the update, the unit will complain that it is missing...<br>
+The unit will reboot after the IOC update is finished:<br>
 ![image](https://user-images.githubusercontent.com/98130152/218586482-d7abf6ec-aef5-44ad-911d-1ddd961b2805.png)
 
-After this reboot is completed and you have switched screens you will see this "error" on screen:
+After this reboot is completed and you have switched screens you will see this "error" on screen:<br>
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
-NO reason to panic! Just press SKIP to let the FW update continue!
+NO reason to panic! Just press SKIP to let the FW update continue!<br>
 NEVER EVER CANCEL the update --> a bricked unit is most likely the result.

@@ -40,5 +40,5 @@ NEVER EVER CANCEL the update --> a bricked unit is most likely the result.
 
 # After conversion
 
-You have to latest navigation DB, as it was deleted during this process.<br>
-Latest GraceNote and RadioStationDB are part of the FWpackage.
+You have to install latest navigation DB, as it was deleted during this process.<br>
+Latest GraceNote and RadioStationDB are part of the FW package.

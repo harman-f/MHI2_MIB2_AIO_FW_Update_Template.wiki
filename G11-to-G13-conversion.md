@@ -29,14 +29,14 @@ If you start from older version, there is a high risk, that IOC update will fail
 In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.
 A few changes to the metainfo2.txt have to be made:
 ## 1. --------------
-- remove # before `checkAllUpdates = "true"`
-- add # before `checkIfNotEqual = "true"`
+- remove # before `checkAllUpdates = "true"`<br />
+- add # before `checkIfNotEqual = "true"`<br />
 
 ![image](https://user-images.githubusercontent.com/98130152/221278474-c6a50c96-11da-462f-8432-d0d2014f6d5f.png)
 
 ## 2. ---------------
-- remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
-- add # before `SupportedTrains = "MHI2_ER_VWG13*`
+- remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`<br />
+- add # before `SupportedTrains = "MHI2_ER_VWG13*`<br />
 
 ![image](https://user-images.githubusercontent.com/98130152/221278608-ad8b13a8-653c-4fb2-83a8-3bb60c25e413.png)
 

@@ -27,7 +27,9 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 # metainfo2.txt
 In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.
-A few changes to the metainfo2.txt have to be made:
+During the FW update the AIO will in addition check for G11 FW installed on unit.
+NAND will only be formatted in case G11 is found on unit.
+A few changes to the metainfo2.txt have to be made:<br />
 ## 1. change selected update packages
 - remove # before `checkAllUpdates = "true"`<br />
 - add # before `checkIfNotEqual = "true"`<br />
@@ -39,10 +41,6 @@ A few changes to the metainfo2.txt have to be made:
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`<br />
 
 ![image](https://user-images.githubusercontent.com/98130152/221278608-ad8b13a8-653c-4fb2-83a8-3bb60c25e413.png)
-
-
-FW update will check for G11 FW installed on unit during installation.
-NAND will only be formatted in case G11 is found on unit.
 
 # During Installation
 

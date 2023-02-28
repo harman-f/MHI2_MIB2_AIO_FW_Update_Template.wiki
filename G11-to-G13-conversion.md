@@ -25,7 +25,6 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
-
 # metainfo2.txt
 
 ## Check metainfo2.txt and change:

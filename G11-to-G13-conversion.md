@@ -26,9 +26,9 @@ If you start from older version, there is a high risk, that IOC update will fail
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
 # metainfo2.txt
-In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.
-During the FW update the AIO will in addition check for G11 FW installed on unit.
-NAND will only be formatted in case G11 is found on unit.
+In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.<br />
+During the FW update the AIO will in addition check for G11 FW installed on unit.<br />
+NAND will only be formatted in case G11 is found on unit.<br />
 A few changes to the metainfo2.txt have to be made:<br />
 ## 1. change selected update packages
 - remove # before `checkAllUpdates = "true"`<br />

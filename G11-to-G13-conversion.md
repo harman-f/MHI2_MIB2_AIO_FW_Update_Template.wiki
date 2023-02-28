@@ -1,3 +1,15 @@
+# Update to latest G11 FW 1st!
+The conversion from G11 to G13 always has to start from the latest G11 FW version:<br>
+* VW: MHI2_ER_VWG11_K3342<br>
+* Skoda: MHI2_ER_SKG11_K3343<br>
+
+If you start from older version, there is a high risk, that IOC update will fail and your screen and button inputs will not work.
+
+# Download latest G11 FW and AIO:
+
+:information_source: Always check for latest AIO [versions](https://mibsolution.one/#/1/9/MHI2%20-%20HARMAN/Firmware)<br />
+⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
+
 # Prepare SD card(s)
 :information_source: SD card with min. 8GB is required
 
@@ -13,17 +25,6 @@
 
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
-# Update to latest G11 FW 1st!
-The conversion from G11 to G13 always has to start from the latest G11 FW version:<br>
-* VW: MHI2_ER_VWG11_K3342<br>
-* Skoda: MHI2_ER_SKG11_K3343<br>
-
-If you start from older version, there is a high risk, that IOC update will fail and your screen and button inputs will not work.
-
-## Download latest G11 FW and AIO:
-
-:information_source: Always check for latest AIO [versions](https://mibsolution.one/#/1/9/MHI2%20-%20HARMAN/Firmware)<br />
-⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
 
 # metainfo2.txt
 

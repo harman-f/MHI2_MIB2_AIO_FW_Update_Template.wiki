@@ -20,6 +20,17 @@ The conversion from G11 to G13 always has to start from the latest G11 FW versio
 
 If you start from older version, there is a high risk, that IOC update will fail and your screen and button inputs will not work.
 
+## 1. Download FW:
+
+:information_source: Always check for latest AIO [versions](https://mibsolution.one/#/1/9/MHI2%20-%20HARMAN/Firmware)
+
+![grafik](https://user-images.githubusercontent.com/98130152/173429464-dfb4c52d-99cd-4f69-8c7f-62091251067e.png)
+
+### Download latest patch collection:
+:information_source: You might also want to get latest [patch collection ](https://mib.mibsolution.one)<br />
+![image](https://user-images.githubusercontent.com/98130152/173449188-c3ebf037-d4ed-43e1-a35a-40c42d1811c5.png)<br />
+⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
+
 # metainfo2.txt
 
 ## Check metainfo2.txt and change:

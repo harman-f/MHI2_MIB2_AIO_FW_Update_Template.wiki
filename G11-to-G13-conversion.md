@@ -26,15 +26,15 @@ If you start from older version, there is a high risk, that IOC update will fail
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
 # metainfo2.txt
-
-## Check metainfo2.txt and change:
-1. --------------
+In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.
+A few changes to the metainfo2.txt have to be made:
+## 1. --------------
 - remove # before `checkAllUpdates = "true"`
 - add # before `checkIfNotEqual = "true"`
 
 ![image](https://user-images.githubusercontent.com/98130152/221278474-c6a50c96-11da-462f-8432-d0d2014f6d5f.png)
 
-2. ---------------
+## 2. ---------------
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`
 

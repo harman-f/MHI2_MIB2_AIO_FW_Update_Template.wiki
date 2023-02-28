@@ -50,7 +50,7 @@ A few changes to the metainfo2.txt have to be made:<br />
 ℹ️ This function is **deactivated** by default.<br />
 <br />
 To enable automatic install rename `_Swdlautorun.txt` to `Swdlautorun.txt`<br />
-![image](https://user-images.githubusercontent.com/98130152/181375963-0778604b-fb78-405a-b7c3-42c05298cfca.png)
+![image](https://user-images.githubusercontent.com/98130152/222006645-e7a25d49-bd55-441d-80f0-0ea50403744f.png)
 
 ℹ️ Installation will start within 60s after plugging in SD card. Unit will reboot into FW update (SWDL) mode.<br />
 The unit might briefly display a message on screen notifying you that the system is not (yet) ready for installation or is preparing installation.<br />

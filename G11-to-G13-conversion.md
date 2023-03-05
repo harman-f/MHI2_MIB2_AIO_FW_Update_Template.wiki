@@ -11,7 +11,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 ⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
 
 # Prepare SD card(s)
-:information_source: SD card with min. 8GB is required
+:information_source: SD card with min. **16GB** is required
 
 :warning: **Do not use microSD card**, only full seize.
 

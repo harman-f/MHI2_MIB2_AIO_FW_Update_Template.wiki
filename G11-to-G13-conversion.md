@@ -18,14 +18,14 @@ If you start from older version, there is a high risk, that IOC update will fail
   - addFecs.txt in /common/tools/ can be adjusted as needed. Change add FECS with e.g. notepad.
 - CarPlay and AndroidAuto will be enabled during the installation.
 - Developer Mode with GEM (hidden Green Engineering Menu) will be enabled during the installation. No need for OBDeleven, VCDS, VCP.
-- WLAN will be enabled - required for e.g.  Porsche Track Precision App
+- WLAN will be enabled
 - Navigation will be enabled
+- Part number will be adjusted ti fir G13 unit
+- Long coding byte 17 will be adjusted to Skin 1
 - Basic backup will be run during installation before any changes to units coding is applied
 - M.I.B. - More Incredible Bash will be enabled to run from SD
 - M.I.B. AIO version - with reduced functions - will be available directly from FW SD card
   - SVM fix, Backup functions, some basic coding checks
-- Enable G11 to G13 FW update - READ: G13_conversion_README.txt
-  - https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/G11-to-G13-conversion
 - Gracenote2 V21 EU
 - RadioStationLogo EU v1.10.40
 

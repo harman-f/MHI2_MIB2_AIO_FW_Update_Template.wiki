@@ -10,6 +10,25 @@ If you start from older version, there is a high risk, that IOC update will fail
 :information_source: Always check for latest AIO [versions](https://mibsolution.one/#/1/9/MHI2%20-%20HARMAN/Firmware)<br />
 ⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
 
+# All-In-One features
+
+- Automatic starting FW update after plugging in SD - Swdlautorun.txt
+- Patched IFS-Root (FEC & CP patch) will be used during the installation.
+- FecContainer will be adjusted with missing FECs during the installation including code for latest maps (073000EE).
+  - addFecs.txt in /common/tools/ can be adjusted as needed. Change add FECS with e.g. notepad.
+- CarPlay and AndroidAuto will be enabled during the installation.
+- Developer Mode with GEM (hidden Green Engineering Menu) will be enabled during the installation. No need for OBDeleven, VCDS, VCP.
+- WLAN will be enabled - required for e.g.  Porsche Track Precision App
+- Navigation will be enabled
+- Basic backup will be run during installation before any changes to units coding is applied
+- M.I.B. - More Incredible Bash will be enabled to run from SD
+- M.I.B. AIO version - with reduced functions - will be available directly from FW SD card
+  - SVM fix, Backup functions, some basic coding checks
+- Enable G11 to G13 FW update - READ: G13_conversion_README.txt
+  - https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/G11-to-G13-conversion
+- Gracenote2 V21 EU
+- RadioStationLogo EU v1.10.40
+
 # Prepare SD card(s)
 :information_source: SD card with min. **16GB** is required
 

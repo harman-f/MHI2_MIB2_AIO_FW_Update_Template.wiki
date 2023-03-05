@@ -12,7 +12,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 # All-In-One features
 
-- Automatic starting FW update after plugging in SD - Swdlautorun.txt
+- Automatic starting FW update after plugging in SD - enable [Swdlautorun.txt](https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/G11-to-G13-conversion#automatic-install-recommended)
 - Patched IFS-Root (FEC & CP patch) will be used during the installation.
 - FecContainer will be adjusted with missing FECs during the installation including code for latest maps (073000EE).
   - addFecs.txt in /common/tools/ can be adjusted as needed. Change add FECS with e.g. notepad.

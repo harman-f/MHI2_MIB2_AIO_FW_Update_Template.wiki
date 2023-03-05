@@ -34,7 +34,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 :warning: **Do not use microSD card**, only full seize.
 
-![grafik](https://user-images.githubusercontent.com/98130152/173999331-cd5ca75e-af2b-4292-8151-f3bd526ca777.png)
+![image](https://user-images.githubusercontent.com/98130152/222974693-775075b6-5a89-410e-ab99-4a941a48ddfe.png)
 
 :warning: **Format SD with FAT32** - other file systems will not work with M.I.B
 

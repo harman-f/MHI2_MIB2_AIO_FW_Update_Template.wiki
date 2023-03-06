@@ -20,7 +20,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 - Developer Mode with GEM (hidden Green Engineering Menu) will be enabled during the installation. No need for OBDeleven, VCDS, VCP.
 - WLAN will be enabled
 - Navigation will be enabled
-- Part number will be adjusted ti fir G13 unit
+- Part number will be adjusted to fit G13 unit
 - Long coding byte 17 will be adjusted to Skin 1
 - Basic backup will be run during installation before any changes to units coding is applied
 - M.I.B. - More Incredible Bash will be enabled to run from SD

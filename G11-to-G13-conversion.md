@@ -51,9 +51,10 @@ Open custom FW archive with 7zip and extract all files to SD card.<br />
 
 ![grafik](https://user-images.githubusercontent.com/98130152/224515386-8e4e6b38-ad35-49ba-9aee-d0d103672eb6.png)
 
+:information_source: This is how the file/folder structure on SD should look like<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515607-93f62a0e-c056-43a9-8fbd-5a96fc2d64b8.png)
 
-:information_source: This is how the file/folder structure on SD should look like<br />
+
 
 ## extract Gracenote to SD card
 <br />
@@ -62,9 +63,9 @@ Open Gracenote2 AIO payload archive with 7zip and extract all files to FW SD car
  
 ![grafik](https://user-images.githubusercontent.com/98130152/224515667-f918b5ad-c70e-4bae-a462-9f2733a5952e.png)
 
+:information_source: This is how the file/folder structure on SD should look like<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515711-a148a759-55f7-481a-b5d3-6ce4f6386b4b.png)
 
-:information_source: This is how the file/folder structure on SD should look like<br />
 
 # metainfo2.txt
 :information_source: In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.<br />

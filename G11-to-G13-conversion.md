@@ -49,13 +49,8 @@ If you start from older version, there is a high risk, that IOC update will fail
 During the FW update the AIO will in addition check for G11 FW installed on unit.<br />
 :warning: NAND will only be formatted in case G11 is found on unit.<br />
 A few changes to the metainfo2.txt have to be made:<br />
-## 1. change selected update packages
-- remove # before `checkAllUpdates = "true"`<br />
-- add # before `checkIfNotEqual = "true"`<br />
 
-![image](https://user-images.githubusercontent.com/98130152/221278474-c6a50c96-11da-462f-8432-d0d2014f6d5f.png)
-
-## 2. adjust supported train
+## adjust _SupportedTrains_ 
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`<br />
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`<br />
 

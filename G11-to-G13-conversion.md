@@ -45,17 +45,24 @@ If you start from older version, there is a high risk, that IOC update will fail
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
 ## extract FW to SD card
+<br />
 Open custom FW archive with 7zip and extract all files to SD card.<br />
+:information_source: Exact file/folder structure will look slightly different for each FW.<br />
+<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515386-8e4e6b38-ad35-49ba-9aee-d0d103672eb6.png)
 
 ![grafik](https://user-images.githubusercontent.com/98130152/224515607-93f62a0e-c056-43a9-8fbd-5a96fc2d64b8.png)
+:information_source: This is how the file/folder structure on SD should look like<br />
 
 ## extract Gracenote to SD card
+<br />
 Open Gracenote2 AIO payload archive with 7zip and extract all files to FW SD card into folder `/Gracenote2/`.<br />
 :information_source: Gracenote2 comes seperatly to reduce file seize of the individual AIO FW packages.<br />
+<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515667-f918b5ad-c70e-4bae-a462-9f2733a5952e.png)
 
 ![grafik](https://user-images.githubusercontent.com/98130152/224515711-a148a759-55f7-481a-b5d3-6ce4f6386b4b.png)
+:information_source: This is how the file/folder structure on SD should look like<br />
 
 # metainfo2.txt
 :information_source: In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.<br />
@@ -63,7 +70,7 @@ During the FW update the AIO will in addition check for G11 FW installed on unit
 :warning: NAND will only be formatted in case G11 is found on unit.<br />
 A few changes to the metainfo2.txt have to be made:<br />
 
-## adjust _SupportedTrains_ 
+## adjust `SupportedTrains` 
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`<br />
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`<br />
 

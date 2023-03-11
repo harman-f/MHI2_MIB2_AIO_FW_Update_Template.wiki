@@ -44,6 +44,19 @@ If you start from older version, there is a high risk, that IOC update will fail
 
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
+## extract FW to SD card
+
+Open custom FW archive with 7zip and extract all files to SD card.
+![grafik](https://user-images.githubusercontent.com/98130152/224515386-8e4e6b38-ad35-49ba-9aee-d0d103672eb6.png)
+
+![grafik](https://user-images.githubusercontent.com/98130152/224515607-93f62a0e-c056-43a9-8fbd-5a96fc2d64b8.png)
+
+## extract Gracenote to SD card
+
+![grafik](https://user-images.githubusercontent.com/98130152/224515667-f918b5ad-c70e-4bae-a462-9f2733a5952e.png)
+
+
+
 # metainfo2.txt
 :information_source: In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.<br />
 During the FW update the AIO will in addition check for G11 FW installed on unit.<br />

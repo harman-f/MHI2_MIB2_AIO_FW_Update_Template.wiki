@@ -49,6 +49,7 @@ If you start from older version, there is a high risk, that IOC update will fail
 Open custom FW archive with 7zip and extract all files to SD card.<br />
 :information_source: Exact file/folder structure will look slightly different for each FW.<br />
 <br />
+
 ![grafik](https://user-images.githubusercontent.com/98130152/224515386-8e4e6b38-ad35-49ba-9aee-d0d103672eb6.png)
 
 ![grafik](https://user-images.githubusercontent.com/98130152/224515607-93f62a0e-c056-43a9-8fbd-5a96fc2d64b8.png)

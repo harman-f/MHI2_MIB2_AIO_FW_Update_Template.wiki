@@ -103,12 +103,13 @@ Screen layout and message will differ between MHI2 brands - on SKODA it looks li
 # During Installation
 
 After the x reboot the old 8'' screen will stop working.<br>
-While the FW update continues you can switch the screen to the new 9.2'' to be able to see the screen output for the last section of the FW update.
+While the FW update continues you can switch the screen to the new 9.2'' to be able to see the screen output for the last section of the FW update.<br>
+The unit will reboot after the IOC update is finished.<br>
 
 ## VW G11 to G13
 
-As the old screen was connected during the start of the update, the unit will - MOST LIKELY - complain that it is missing...<br>
-The unit will reboot after the IOC update is finished:<br>
+As the old G11 screen was connected during the start of the update, the unit will - MOST LIKELY - complain that it is missing...<br>
+
 ![image](https://user-images.githubusercontent.com/98130152/218586482-d7abf6ec-aef5-44ad-911d-1ddd961b2805.png)
 
 After this reboot is completed and you have switched screens you will see this "error" on screen:<br>

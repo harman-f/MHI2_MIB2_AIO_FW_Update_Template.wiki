@@ -6,9 +6,9 @@
 
 
 # Update to latest G11 FW 1st!
-The conversion from G11 to G13 always has to start from the latest G11 FW version:<br />
-* VW: MHI2_ER_VWG11_K3342<br />
-* Skoda: MHI2_ER_SKG11_K3343<br />
+The conversion from G11 to G13 has to start certain G11 FW version:<br />
+* VW: Any MHI2_ER_VWG11_*3***<br />
+* Skoda: All MHI2_ER_SKG11_*****<br />
 
 If you start from older version, there is a high risk, that IOC update will fail and your screen and button inputs will not work.
 

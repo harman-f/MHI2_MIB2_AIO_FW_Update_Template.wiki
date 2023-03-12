@@ -1,3 +1,9 @@
+# Requirements
+* You will need a 9.2'' display to run G13 FW. Smaller screens are NOT working
+* Always get yourself fresh SD cards - see below
+* keep backup and logs after update - always good to have them - just in case!
+
+
 # Update to latest G11 FW 1st!
 The conversion from G11 to G13 always has to start from the latest G11 FW version:<br />
 * VW: MHI2_ER_VWG11_K3342<br />

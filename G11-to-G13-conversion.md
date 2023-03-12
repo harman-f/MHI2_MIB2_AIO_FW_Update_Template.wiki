@@ -106,13 +106,13 @@ After the x reboot the old 8'' screen will stop working.<br>
 While the FW update continues you can switch the screen to the new 9.2'' to be able to see the screen output for the last section of the FW update.<br>
 The unit will reboot after the IOC update is finished.<br>
 
-## VW G11 to G13
-
-As the old G11 screen was connected during the start of the update, the unit will - MOST LIKELY - complain that it is missing...<br>
-
 ![image](https://user-images.githubusercontent.com/98130152/218586482-d7abf6ec-aef5-44ad-911d-1ddd961b2805.png)
 
-After this reboot is completed and you have switched screens you will see this "error" on screen:<br>
+After the reboot the G13 screen is required for a working screen output - on G11 the screen will just stay black.<br>
+
+## VW G11 to G13
+
+After this reboot is completed and you have switched screens you will - most likely - see this "error" on screen:<br>
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!<br>
 NEVER EVER CANCEL the update --> a bricked unit is most likely the result.
@@ -120,4 +120,4 @@ NEVER EVER CANCEL the update --> a bricked unit is most likely the result.
 # After conversion
 
 You have to install latest navigation DB, as it was deleted during this process.<br>
-Latest GraceNote and RadioStationDB are part of the FW package.
+Latest Gracenote2 and RadioStationDB are part of the FW package and do not require any additional updates.<br>

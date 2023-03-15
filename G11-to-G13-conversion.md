@@ -1,5 +1,5 @@
 # ⚠️ Requirements ⚠️
-* Read this article in FULL! BEFORE you start a conversion!
+*** Read this article in FULL! BEFORE you start a conversion!**
 * You will need a 9.2'' display to run G13 FW. Smaller screens are NOT working
 * Always get yourself fresh SD cards - see below
 * keep backup and logs after update - always good to have them - just in case!
@@ -158,12 +158,22 @@ The unit will reboot after the IOC update is finished.<br>
 
 After the reboot the G13 screen is required for a working screen output - on G11 the screen will just stay black.<br>
 
-## VW G11 to G13
+## VW G11 to G13 - error DUV101
 
 After this reboot is completed and you have switched screens you will - most likely - see this "error" on screen:<br>
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!<br>
-NEVER EVER CANCEL the update --> a bricked unit is most likely the result.
+**⚠️ NEVER EVER CANCEL the update --> a bricked unit is most likely the result.<br>**
+
+## stuck on reboot - welcome screen
+
+ℹ️Sometimes the reboot - even during FW update - can get stuck<br>
+Unit will show `Welcome Screen`.
+Wait for 5 minutes, if nothings happens:
+* Keep SD card in unit!
+* Reboot unit by pressing power button for 10s<br>
+<br>
+After reboot installtion should continue. If not, get in contact with an expert!<br>
 
 # After conversion
 

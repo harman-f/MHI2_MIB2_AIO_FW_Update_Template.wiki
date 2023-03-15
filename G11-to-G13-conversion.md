@@ -69,17 +69,65 @@ Open Gracenote2 AIO payload archive with 7zip and extract all files to FW SD car
 :information_source: This is how the file/folder structure on SD should look like<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515711-a148a759-55f7-481a-b5d3-6ce4f6386b4b.png)
 
-# metainfo2.txt
+# Adjust FW before install
+
+Although, the AIO already comes mostly pre configured, some part still need user interaction:
+
+## metainfo2.txt - enable G11 -> G13 conversion
 :information_source: In delivery condition the G13 AIO are not configured to run G11 to G13 conversions.<br />
 During the FW update the AIO will in addition check for G11 FW installed on unit.<br />
 :warning: NAND will only be formatted in case G11 is found on unit.<br />
 A few changes to the metainfo2.txt have to be made:<br />
 
-## adjust `SupportedTrains` 
+### adjust `SupportedTrains` 
 - remove # before `SupportedTrains = "SupportedTrains = "MHI2_ER_VWG11_K3342"`<br />
 - add # before `SupportedTrains = "MHI2_ER_VWG13*`<br />
 
 ![image](https://user-images.githubusercontent.com/98130152/221278608-ad8b13a8-653c-4fb2-83a8-3bb60c25e413.png)
+
+## Navigation region
+
+Custom AIO are available for ER and US FW.<br />
+As standard they are configures to enable EU and NAR map regions during installation. <br />
+<br />
+**:warning: Only proceed, if your want to use your car outside of these regions.<br />**
+:information_source: You need to manually edit the following file to contain the map region needed:<br />
+<br />
+AIO SD card `/common/tools/finalScriptSequence.sh`<br />
+Use Notepad++ to edit the file - other editors might change EOL type and currupt the script<br />
+The value in the command given below - here **2 / NAR** - will define the map region.<br />
+`${2}/apps/navon -a 2 -noboot`<br />
+
+![grafik](https://user-images.githubusercontent.com/98130152/225434218-a4cfa2a8-8bcd-4c8c-8be7-1c6bd1e800a6.png)
+
+Slect the fitting value from the list below:<br />
+
+| Navigation Country | value
+| --- | ---
+| Nav disabled | 0
+| EU | 1
+| NAR | 2
+| MSA | 3
+| Korea | 4
+| China | 5
+| Japan | 6
+| AsiaPacific | 7
+| Australia | 8
+| South Africa | 9
+| NEAST | 10
+| NMAfrica | 11
+| MEAST | 12
+| CentralAsia | 13
+| India | 14
+| Israel | 15
+| Taiwan | 16
+| MSA 2 (Chile | 17
+| China 2 | 18
+| China 3 | 19
+<br />
+:information_source:  In case you are unsure about the value/region.<br />
+Install M.I.B before conversion/FW update and get the value from GEM screen:<br />
+`M.I.B. -> NAVIGATION -> NAVIGATION STATUS`<br /> will show you the currently coded value<br />
 
 ## Start installation
 

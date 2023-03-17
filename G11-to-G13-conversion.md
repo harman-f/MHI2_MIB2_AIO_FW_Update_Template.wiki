@@ -52,16 +52,6 @@ After this reboot is completed and you have switched screens you will - most lik
 NO reason to panic! Just press SKIP to let the FW update continue!<br>
 **⚠️ NEVER EVER CANCEL the update --> a bricked unit is most likely the result.<br>**
 
-## stuck on reboot - welcome screen
-
-ℹ️Sometimes the reboot - even during FW update - can get stuck<br>
-Unit will show `Welcome Screen`.
-Wait for 5 minutes, if nothings happens:
-* Keep SD card in unit!
-* Reboot unit by pressing power button for 10s<br>
-<br>
-After reboot installtion should continue. If not, get in contact with an expert!<br>
-
 # After conversion
 
 You have to install latest navigation DB, as it was deleted during this process.<br>

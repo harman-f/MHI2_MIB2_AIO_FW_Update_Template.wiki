@@ -54,5 +54,5 @@ NO reason to panic! Just press SKIP to let the FW update continue!<br>
 
 # After conversion
 
-You have to install latest navigation DB, as it was deleted during this process.<br>
-Latest Gracenote2 and RadioStationDB are part of the FW package and do not require any additional updates.<br>
+**You have to install latest [maps](https://mibsolution.one/#/1/15/MHI2(Q))**, as they were deleted during the conversion process.<br>
+

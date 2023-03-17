@@ -58,3 +58,93 @@ Open Gracenote2 AIO payload archive with 7zip and extract all files to FW SD car
 
 :information_source: This is how the file/folder structure on SD should look like<br />
 ![grafik](https://user-images.githubusercontent.com/98130152/224515711-a148a759-55f7-481a-b5d3-6ce4f6386b4b.png)
+
+# Adjustment AIO FW
+
+Some configuration of the AIO FW is still required.
+
+## Navigation region
+
+Custom AIO are available for ER and US FW.<br />
+As standard they are configures to enable EU and NAR map regions during installation. <br />
+<br />
+**:warning: Only proceed, if your want to use your car outside of these regions.<br />**
+:information_source: You need to manually edit the following file to contain the map region needed:<br />
+<br />
+AIO SD card `/common/tools/finalScriptSequence.sh`<br />
+Use Notepad++ to edit the file - other editors might change EOL type and currupt the script<br />
+The value in the command given below - here **2 / NAR** - will define the map region.<br />
+`${2}/apps/navon -a 2 -noboot`<br />
+
+![grafik](https://user-images.githubusercontent.com/98130152/225434218-a4cfa2a8-8bcd-4c8c-8be7-1c6bd1e800a6.png)
+
+Slect the fitting value from the list below:<br />
+
+| Navigation Country | value
+| --- | ---
+| Nav disabled | 0
+| EU | 1
+| NAR | 2
+| MSA | 3
+| Korea | 4
+| China | 5
+| Japan | 6
+| AsiaPacific | 7
+| Australia | 8
+| South Africa | 9
+| NEAST | 10
+| NMAfrica | 11
+| MEAST | 12
+| CentralAsia | 13
+| India | 14
+| Israel | 15
+| Taiwan | 16
+| MSA 2 (Chile | 17
+| China 2 | 18
+| China 3 | 19
+<br />
+:information_source:  In case you are unsure about the value/region.<br />
+Install M.I.B before conversion/FW update and get the value from GEM screen:<br />
+`M.I.B. -> NAVIGATION -> NAVIGATION STATUS`<br /> will show you the currently coded value<br />
+
+# Start installation
+
+## Automatic install (recommended)
+
+`Swdlautorun.txt` in root will trigger an automatic installation of M.I.B without further user interaction.<br />
+ℹ️ This function is **deactivated** by default.<br />
+<br />
+To enable automatic install rename `_Swdlautorun.txt` to `Swdlautorun.txt`<br />
+![image](https://user-images.githubusercontent.com/98130152/222006645-e7a25d49-bd55-441d-80f0-0ea50403744f.png)
+
+ℹ️ Installation will start within 60s after plugging in SD card. Unit will reboot into FW update (SWDL) mode.<br />
+The unit might briefly display a message on screen notifying you that the system is not (yet) ready for installation or is preparing installation.<br />
+This is normal, just wait for the reboot.<br />
+⚠️ Do NOT remove SD card
+
+Screen layout and message will differ between MHI2 brands - on SKODA it looks like this:<br />
+![image](https://user-images.githubusercontent.com/98130152/181376555-7d6c7f84-9e48-4fb0-bff5-72887a3cfb81.png)
+
+# During installation
+
+* Wait for the update to be installed - **be patient**.<br />
+* System will reboot a few times during the firmware update procedure. The screen can stay off or stuck on the Porsche logo for several seconds.<br />
+* Depending on the start firmware version the update will take between 10 - 40 minutes (this is why an external charger is required.<br />
+* The installation will finish with a 'Summary of devices' screen of all installed packages and their installation status.<br />
+   * Updates packages have to show Y(es)<br />
+   * Packages will be different based on original FW version<br />
+   * Exit this screen by pressing 'Continue' on screen<br />
+   * ![image](https://user-images.githubusercontent.com/98130152/178356101-c8008fb4-85e1-4750-b1c1-91a7fdfe2e2f.png)<br />
+* Last screen will be 'Start backup documentation'<br />
+   * Exit this screem by pressing 'Cancel backup documentation' on screen<br />
+   * ![image](https://user-images.githubusercontent.com/98130152/178356543-8b00f7b8-f5cd-4203-9b03-5eb8331a6b50.png)<br />
+   * This is as it should be<br />
+   * Unit will reboot one more time<br />
+   * Unit boots up into normal user interface<br />
+
+# SVM fix
+
+Use built-in M.I.B AIO version to run SVM fix.<br />
+Enter GEM select function:<br />
+![image](https://user-images.githubusercontent.com/98130152/178356676-128374db-d50b-4f4f-981b-377d0ef83e5d.png)<br />
+This will run for a few minutes and the unit will reboot one last time<br />

@@ -128,23 +128,29 @@ Screen layout and message will differ between MHI2 brands - on SKODA it looks li
 # During installation
 
 * Wait for the update to be installed - **be patient**.<br />
-* System will reboot a few times during the firmware update procedure. The screen can stay off or stuck on the Porsche logo for several seconds.<br />
-* Depending on the start firmware version the update will take between 10 - 40 minutes (this is why an external charger is required.<br />
-* The installation will finish with a 'Summary of devices' screen of all installed packages and their installation status.<br />
+* Unit will reboot **three** times during the firmware update procedure.<br />
+* Depending on FW version on unit the update will take between 10 - 40 minutes (this is why an external charger is required).<br />
+* Basic unit backup will already be created during installation and stored on SD card `/backup/`. <br />
+* The installation will finish with a 'Summary of devices' screen - showing all installed packages and their installation status.<br />
    * Updates packages have to show Y(es)<br />
    * Packages will be different based on original FW version<br />
    * Exit this screen by pressing 'Continue' on screen<br />
-   * ![image](https://user-images.githubusercontent.com/98130152/178356101-c8008fb4-85e1-4750-b1c1-91a7fdfe2e2f.png)<br />
-* Last screen will be 'Start backup documentation'<br />
+* Last screen will show 'Start backup documentation / Start diagnostic tester: Main unit/version...'<br />
    * Exit this screem by pressing 'Cancel backup documentation' on screen<br />
-   * ![image](https://user-images.githubusercontent.com/98130152/178356543-8b00f7b8-f5cd-4203-9b03-5eb8331a6b50.png)<br />
-   * This is as it should be<br />
+   * Yes, CANCEL is correct here!<br />
    * Unit will reboot one more time<br />
-   * Unit boots up into normal user interface<br />
+* Unit boots up into normal user interface<br />
 
 # SVM fix
+
+After the FW update there will be an error - Software Version Management Error (SVM) - in your 5F device visible via OBD.
 
 Use built-in M.I.B AIO version to run SVM fix.<br />
 Enter GEM select function:<br />
 ![image](https://user-images.githubusercontent.com/98130152/178356676-128374db-d50b-4f4f-981b-377d0ef83e5d.png)<br />
 This will run for a few minutes and the unit will reboot one last time<br />
+
+# After AIO installation
+
+You might want to update your [maps](https://mibsolution.one/#/1/15/MHI2(Q)).
+Or use [M.I.B](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash)

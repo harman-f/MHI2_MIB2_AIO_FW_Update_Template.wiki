@@ -152,5 +152,5 @@ This will run for a few minutes and the unit will reboot one last time<br />
 
 # After AIO installation
 
-You might want to update your [maps](https://mibsolution.one/#/1/15/MHI2(Q)).
+You might want to update your [maps](https://mibsolution.one/#/1/15/MHI2(Q)).<br />
 Or use [M.I.B](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash)

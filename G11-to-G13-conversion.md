@@ -1,5 +1,5 @@
 # ⚠️ Requirements ⚠️
-** Read this article in FULL! BEFORE you start a conversion!**
+**Read this article in FULL! BEFORE you start a conversion!**
 * You will need a 9.2'' display to run G13 FW. Smaller screens are NOT working
 * Always get yourself fresh SD cards - see below
 * keep backup and logs after update - always good to have them - just in case!

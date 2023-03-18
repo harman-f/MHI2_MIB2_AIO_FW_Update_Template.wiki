@@ -20,7 +20,7 @@ The conversion from G11 to G13 has to start certain G11 FW version:<br />
 If you start from older version, there is a high risk, that IOC update will fail and your screen and button inputs will not work.
 
 # G11 to G13 All-In-One features
-_In addition to the general features_
+_In addition to the [general AIO features](https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/AIO-installation#general-aio-features)_
 
 - Part number will be adjusted to fit G13 unit
 - Long coding byte 17 will be adjusted to Skin 1

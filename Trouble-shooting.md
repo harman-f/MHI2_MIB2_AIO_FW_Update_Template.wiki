@@ -1,5 +1,5 @@
 There are a few issues, that can pop up from time to time on all kinds of FW updates.<br />
-They are **not **linked to the AIO FW in any specific way.<br />
+They are **not** linked to the AIO FW in any specific way.<br />
 And seem to be a VAG gift ;)<br />
 
 Below you will find a collection of common issues:<br />

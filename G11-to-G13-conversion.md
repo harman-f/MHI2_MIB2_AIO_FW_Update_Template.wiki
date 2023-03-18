@@ -1,10 +1,16 @@
 # ⚠️ Requirements ⚠️
 **Read this article in FULL! BEFORE you start a conversion!**
-* Read general AIO installation instructions: https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/AIO-installation
+* Also read general AIO installation instructions: https://github.com/harman-f/MHI2_MIB2_AIO_FW_Update_Template/wiki/AIO-installation
 * You will need a 9.2'' display to run G13 FW. Smaller screens are NOT working
+
+| **Model**    | **Part Number** |
+|--------------|-----------------|
+| VW           | 5G6919606       |
+| SupberB      | 3V0919606D      |
+| Octavia      | 5E0919606D      |
+| Karoq/Kodiaq | 565919606       |
 * Always get yourself a fresh SD cards - see below for specs
 * Keep backup and logs after update - always good to have them - just in case!
-
 
 # Update to latest G11 FW 1st!
 The conversion from G11 to G13 has to start certain G11 FW version:<br />

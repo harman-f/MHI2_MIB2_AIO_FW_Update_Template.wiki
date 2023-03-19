@@ -52,7 +52,7 @@ While the FW update continues you can switch the screen to the new 9.2'' to be a
 After the reboot the G13 screen is required for a working screen output - on G11 the screen will just stay black.<br>
 
 ## VW G11 to G13 - error DUV101
-**"OPTIONAL" - does not pop up all the time!**
+**"OPTIONAL" - does not pop up all the time!**<br>
 After switching to G13 screen you will - most likely - see this "error" on screen:<br>
 ![image](https://user-images.githubusercontent.com/98130152/218586311-56605687-5177-45a6-b953-3ed00e960735.png)
 NO reason to panic! Just press SKIP to let the FW update continue!<br>

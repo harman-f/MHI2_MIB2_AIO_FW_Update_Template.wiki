@@ -9,6 +9,7 @@
 | SupberB      | 3V0919606D      |
 | Octavia      | 5E0919606D      |
 | Karoq/Kodiaq | 565919606       |
+* VW drivers, please note, that a Dynaudio external amp without INDEX **will not** work after conversion!
 * Always get yourself a fresh SD cards - see below for specs
 * Keep backup and logs after update - always good to have them - just in case!
 

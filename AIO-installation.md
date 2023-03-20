@@ -52,7 +52,7 @@ Open custom FW archive with 7zip and extract all files to SD card.<br />
 
 ## extract Gracenote to SD card
 Open Gracenote2 AIO payload archive with 7zip and extract all files to FW SD card into folder `/Gracenote2/`.<br />
-:information_source: Gracenote2 comes seperatly to reduce file seize of the individual AIO FW packages.<br />
+:information_source: Gracenote2 - [Gracenote2_AIO_payload.7z](https://mibsolution.one/#/1/10/MQB_Solution/MHI2%20-%20HARMAN/Firmware) -  comes seperatly to reduce file seize of the individual AIO FW packages.<br />
  
 ![grafik](https://user-images.githubusercontent.com/98130152/224515667-f918b5ad-c70e-4bae-a462-9f2733a5952e.png)
 

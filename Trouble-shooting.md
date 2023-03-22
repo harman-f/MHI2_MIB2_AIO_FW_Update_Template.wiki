@@ -15,7 +15,7 @@ As soon as you get any strange issues during installation of the FW related to s
 ⚠️ Do not switch you unit off or cancle the FW update.<br>
 Get fresh SD card, copy the same files on it again and continue the update!<br>
 
-## stuck on welcome screen - after reboot
+## stuck on welcome/start screen - after reboot
 
 ℹ️Sometimes the reboot - even during FW update - can get stuck<br>
 Unit will show `Welcome Screen`.<br>

@@ -32,4 +32,4 @@ On very rare occasions the unit can get stuck in an undefined state after reboot
 * Keep SD card in unit!
 * Pull fuse of 5F unit or disconnect car battery to get unit back up and running.<br>
 <br />
-A reset via power button will **NOT** work in this case.<br>
+A reset via power button will **NOT** work in this case.

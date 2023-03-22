@@ -28,8 +28,8 @@ After reboot installtion should continue. If not, get in contact with an expert!
 ## unit not responding - black screen - after reboot
 
 Sadly, a VAG issue.<br />
-On very rare occasions the unit can get stuck in an undefined state after reboot.<br />
+On very rare occasions the unit can get stuck in an undefined state after reboot.<br>
 * Keep SD card in unit!
-* Pull fuse of 5F unit or disconnect car battery to get unit back up and running.<br />
+* Pull fuse of 5F unit or disconnect car battery to get unit back up and running.<br>
 <br />
-A reset via power button will **NOT** work in this case.<br />
+A reset via power button will **NOT** work in this case.<br>

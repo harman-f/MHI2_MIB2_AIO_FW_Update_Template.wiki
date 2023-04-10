@@ -3,12 +3,14 @@
 * Always get yourself a fresh SD cards - see below for specs
 * Keep backup and logs after update - always good to have them - just in case!
 
-**Pause a moment and think** - DO I really need the AIO or would [M.I.B](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B#add-patch-files) be just fine to patch my unit?<br />
-* The AIO are here to create an overall safe and easy experience.
+**Pause a moment and think** - Do I really need the AIO or would [M.I.B](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B#add-patch-files) be just fine to patch my unit?<br />
+* The AIOs are made to create an overall safe and easy experience.
 * If you run a really old FW, latest FW might give you some small advantages.
-* VAG is never publishing a FW changelog - Overall most FW seem to unchanged even is there are years between the versions.
+* VAG is never publishing a FW changelog - so what is better is mostly guess work or based on observations from us users.
+* Overall most FW seem to unchanged even is there are years between the versions.
 
 If you are on one of the latest versions, it might just be better to use M.I.B to patch the stock FW and activate the features/coding you want.
+However, AIO will always work ;)
 
 # Download latest AIO FW available:
 
